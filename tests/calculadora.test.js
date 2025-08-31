@@ -1,5 +1,5 @@
 const { calcularDesconto } = require('../src/calculadora');
 
-const resultadoDaCompra = calcularDesconto(25, 10);
+const resultadoDaCompraComDesconto = calcularDesconto(25, 10);
 
-console.log(resultadoDaCompra);
+console.log(resultadoDaCompraComDesconto);
